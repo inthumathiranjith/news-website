@@ -1,0 +1,21 @@
+.nature-world{
+    padding: 12px;
+    border-radius: 16px;
+    width: 100px;
+    border: 1px cornsilk;
+}
+.nature-world img{
+    width: 350px;
+}
+.nature-img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+}
+
+.nature-container button{
+    padding: 4px 8px;
+    border-radius: 8px;
+    background-color: darkgray;
+}
